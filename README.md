@@ -2,7 +2,11 @@
 
 **স্তর:** Level 2 (প্রকৃতি ও বাস্তব পৃথিবী কীভাবে কাজ করে)
 
-## এই Part-এ কী কী থাকবে
+## প্রকাশিত অধ্যায়সমূহ
+
+1. [Lesson 01: শক্তি ও গতির মূল সূত্র — Energy Conservation, Newton's Laws ও Systems Thinking](./01-physics-first-principles/lesson-01-energy-conservation-newtons-laws-systems.md) | [Audio / Read-Aloud Script](./01-physics-first-principles/lesson-01-audio-script.txt)
+
+## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-physics-first-principles/` — বল, শক্তি, গতি, বিদ্যুৎ, চুম্বকত্ব ও তরঙ্গ
 * `02-chemistry-and-materials/` — পরমাণু, বন্ধন, বিক্রিয়া ও আধুনিক ম্যাটেরিয়াল সায়েন্স
 * `03-biology-and-human-brain/` — কোষ, মানবদেহ, নিউরোসায়েন্স ও মস্তিষ্কের কার্যপ্রণালী
