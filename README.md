@@ -1,2 +1,14 @@
-# Part-03-Core-Science
-Part 03: Core Science — First-Principles Physics, Chemistry, Biology, Human Brain, and Systems Thinking
+# Part 03: Core Science & Systems Thinking
+
+**স্তর:** Level 2 (প্রকৃতি ও বাস্তব পৃথিবী কীভাবে কাজ করে)
+
+## এই Part-এ কী কী থাকবে
+* `01-physics-first-principles/` — বল, শক্তি, গতি, বিদ্যুৎ, চুম্বকত্ব ও তরঙ্গ
+* `02-chemistry-and-materials/` — পরমাণু, বন্ধন, বিক্রিয়া ও আধুনিক ম্যাটেরিয়াল সায়েন্স
+* `03-biology-and-human-brain/` — কোষ, মানবদেহ, নিউরোসায়েন্স ও মস্তিষ্কের কার্যপ্রণালী
+* `04-systems-thinking/` — ফিডব্যাক লুপ, জটিল সিস্টেম ও Emergence
+
+## নেভিগেশন
+| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
+| :--- | :--- | :--- |
+| [Part-02-Thinking-Logic-Math](https://github.com/MahediIslamNadim/Part-02-Thinking-Logic-Math) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-04-Faith-Ethics-Character](https://github.com/MahediIslamNadim/Part-04-Faith-Ethics-Character) |
