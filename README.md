@@ -1,6 +1,6 @@
 # Part 03: Core Science (পদার্থবিজ্ঞান ও রসায়নের মূল ভিত্তি)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH` ও ব্যাটারির রসায়ন শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH`, ব্যাটারির রসায়ন এবং তাপ সঞ্চালন শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [Gravity, Pressure ও ভারী লোহার জাহাজ পানিতে ভাসে কেন?](03-forces-and-fluids/lesson-03-gravity-pressure-and-why-ships-float.md) | [অডিও স্ক্রিপ্ট](03-forces-and-fluids/lesson-03-audio-script.txt)
 - **Lesson 04:** [শব্দ, আলো ও Electromagnetism — অদৃশ্য তরঙ্গ কীভাবে মোবাইল, স্পিকার ও চুম্বক চালায়?](04-waves-and-magnetism/lesson-04-sound-waves-light-and-electromagnetism.md) | [অডিও স্ক্রিপ্ট](04-waves-and-magnetism/lesson-04-audio-script.txt)
 - **Lesson 05:** [Acids, Bases, pH ও ব্যাটারির রসায়ন](05-chemistry-in-daily-life/lesson-05-acids-bases-ph-and-how-batteries-store-energy.md) | [অডিও স্ক্রিপ্ট](05-chemistry-in-daily-life/lesson-05-audio-script.txt)
+- **Lesson 06:** [তাপ সঞ্চালন — Conduction, Convection, Radiation ও থার্মোফ্লাস্ক](06-heat-and-states-of-matter/lesson-06-conduction-convection-radiation-and-why-thermos-flasks-work.md) | [অডিও স্ক্রিপ্ট](06-heat-and-states-of-matter/lesson-06-audio-script.txt)
