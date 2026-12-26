@@ -1,6 +1,6 @@
 # Part 03: Core Science (পদার্থবিজ্ঞান ও রসায়নের মূল ভিত্তি)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH`, ব্যাটারির রসায়ন, তাপ সঞ্চালন এবং আলোকবিজ্ঞান (`Optics & Lenses`) শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH`, ব্যাটারির রসায়ন, তাপ সঞ্চালন, আলোকবিজ্ঞান (`Optics & Lenses`), এবং `Materials Science, Semiconductors & Nuclear Energy` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -11,3 +11,4 @@
 - **Lesson 05:** [Acids, Bases, pH ও ব্যাটারির রসায়ন](05-chemistry-in-daily-life/lesson-05-acids-bases-ph-and-how-batteries-store-energy.md) | [অডিও স্ক্রিপ্ট](05-chemistry-in-daily-life/lesson-05-audio-script.txt)
 - **Lesson 06:** [তাপ সঞ্চালন — Conduction, Convection, Radiation ও থার্মোফ্লাস্ক](06-heat-and-states-of-matter/lesson-06-conduction-convection-radiation-and-why-thermos-flasks-work.md) | [অডিও স্ক্রিপ্ট](06-heat-and-states-of-matter/lesson-06-audio-script.txt)
 - **Lesson 07:** [আলোর প্রতিফলন, প্রতিসরণ, লেন্স ও Fiber Optics](07-optics-and-lenses/lesson-07-reflection-refraction-lenses-and-fiber-optics.md) | [অডিও স্ক্রিপ্ট](07-optics-and-lenses/lesson-07-audio-script.txt)
+- **Lesson 08:** [পদার্থবিজ্ঞানের বিস্ময় — Materials Science, Semiconductors ও Nuclear Energy](08-materials-and-nuclear-energy/lesson-08-materials-science-semiconductors-and-nuclear-energy.md) | [অডিও স্ক্রিপ্ট](08-materials-and-nuclear-energy/lesson-08-audio-script.txt)
