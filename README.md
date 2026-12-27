@@ -1,6 +1,6 @@
 # Part 03: Core Science (পদার্থবিজ্ঞান ও রসায়নের মূল ভিত্তি)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH`, ব্যাটারির রসায়ন, তাপ সঞ্চালন, আলোকবিজ্ঞান (`Optics & Lenses`), `Materials Science, Semiconductors & Nuclear Energy`, `Quantum Mechanics & Relativity`, `Entropy, Solar PV & Clean Energy Physics`, এবং `Biophysics, Osmosis, DNA & Bio-Materials` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH`, ব্যাটারির রসায়ন, তাপ সঞ্চালন, আলোকবিজ্ঞান (`Optics & Lenses`), `Materials Science, Semiconductors & Nuclear Energy`, `Quantum Mechanics & Relativity`, `Entropy, Solar PV & Clean Energy Physics`, `Biophysics, Osmosis, DNA & Bio-Materials`, এবং `Fluid Dynamics, Aerodynamics & Turbulence` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -15,3 +15,4 @@
 - **Lesson 09:** [Quantum Mechanics ও Relativity — যে অদ্ভুত পদার্থবিজ্ঞান ছাড়া GPS, Laser আর LED চলত না](09-quantum-and-relativity-intuition/lesson-09-quantum-mechanics-relativity-and-how-gps-lasers-work.md) | [অডিও স্ক্রিপ্ট](09-quantum-and-relativity-intuition/lesson-09-audio-script.txt)
 - **Lesson 10:** [Entropy, Second Law of Thermodynamics, Solar PV ও Clean Energy Physics](10-thermodynamics-entropy-and-clean-energy/lesson-10-entropy-second-law-solar-pv-and-clean-energy-physics.md) | [অডিও স্ক্রিপ্ট](10-thermodynamics-entropy-and-clean-energy/lesson-10-audio-script.txt)
 - **Lesson 11:** [Biophysics, Osmosis, DNA ও Bio-Materials — প্রকৃতির ন্যানো-ইঞ্জিনিয়ারিং এবং জীববিজ্ঞানের পদার্থবিজ্ঞান](11-biophysics-dna-and-biomaterials/lesson-11-biophysics-osmosis-dna-and-nature-nano-engineering.md) | [অডিও স্ক্রিপ্ট](11-biophysics-dna-and-biomaterials/lesson-11-audio-script.txt)
+- **Lesson 12:** [Fluid Dynamics, Aerodynamics ও Turbulence — উড়োজাহাজ-ড্রোন কীভাবে ওড়ে, ঝড় কীভাবে তৈরি হয় এবং Bernoulli-র সূত্র](12-fluid-dynamics-aerodynamics-and-turbulence/lesson-12-fluid-dynamics-bernoulli-lift-drag-and-turbulence.md) | [অডিও স্ক্রিপ্ট](12-fluid-dynamics-aerodynamics-and-turbulence/lesson-12-audio-script.txt)
