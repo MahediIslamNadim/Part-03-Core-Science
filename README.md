@@ -1,6 +1,6 @@
 # Part 03: Core Science (পদার্থবিজ্ঞান ও রসায়নের মূল ভিত্তি)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH`, ব্যাটারির রসায়ন, তাপ সঞ্চালন, আলোকবিজ্ঞান (`Optics & Lenses`), `Materials Science, Semiconductors & Nuclear Energy`, `Quantum Mechanics & Relativity`, `Entropy, Solar PV & Clean Energy Physics`, `Biophysics, Osmosis, DNA & Bio-Materials`, `Fluid Dynamics, Aerodynamics & Turbulence`, এবং `Resonance, Acoustics, Ultrasound & Metamaterials` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় শক্তি, নিউটনের সূত্র, পরমাণু, আলো, মহাকর্ষ, `Electromagnetism`, `pH`, ব্যাটারির রসায়ন, তাপ সঞ্চালন, আলোকবিজ্ঞান (`Optics & Lenses`), `Materials Science, Semiconductors & Nuclear Energy`, `Quantum Mechanics & Relativity`, `Entropy, Solar PV & Clean Energy Physics`, `Biophysics, Osmosis, DNA & Bio-Materials`, `Fluid Dynamics, Aerodynamics & Turbulence`, `Resonance, Acoustics, Ultrasound & Metamaterials`, এবং `Electrochemistry, Corrosion, Catalysis & Water Electrolysis` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -17,3 +17,4 @@
 - **Lesson 11:** [Biophysics, Osmosis, DNA ও Bio-Materials — প্রকৃতির ন্যানো-ইঞ্জিনিয়ারিং এবং জীববিজ্ঞানের পদার্থবিজ্ঞান](11-biophysics-dna-and-biomaterials/lesson-11-biophysics-osmosis-dna-and-nature-nano-engineering.md) | [অডিও স্ক্রিপ্ট](11-biophysics-dna-and-biomaterials/lesson-11-audio-script.txt)
 - **Lesson 12:** [Fluid Dynamics, Aerodynamics ও Turbulence — উড়োজাহাজ-ড্রোন কীভাবে ওড়ে, ঝড় কীভাবে তৈরি হয় এবং Bernoulli-র সূত্র](12-fluid-dynamics-aerodynamics-and-turbulence/lesson-12-fluid-dynamics-bernoulli-lift-drag-and-turbulence.md) | [অডিও স্ক্রিপ্ট](12-fluid-dynamics-aerodynamics-and-turbulence/lesson-12-audio-script.txt)
 - **Lesson 13:** [Resonance, Acoustics, Ultrasound ও Metamaterials — একটি সাধারণ সুর কীভাবে সেতু ভেঙে দিতে পারে এবং শব্দ দিয়ে শরীরের ভেতর দেখা যায়?](13-acoustics-resonance-and-metamaterials/lesson-13-resonance-acoustics-ultrasound-and-metamaterials.md) | [অডিও স্ক্রিপ্ট](13-acoustics-resonance-and-metamaterials/lesson-13-audio-script.txt)
+- **Lesson 14:** [Electrochemistry, Corrosion, Catalysis ও Water Electrolysis — লোহায় মরিচা কেন পড়ে, ক্যাটালিস্ট কীভাবে বিক্রিয়া দ্রুত করে এবং পানি ভেঙে হাইড্রোজেন জ্বালানি তৈরির বিজ্ঞান](14-electrochemistry-corrosion-catalysis-and-green-hydrogen/lesson-14-electrochemistry-corrosion-catalysis-and-water-electrolysis.md) | [অডিও স্ক্রিপ্ট](14-electrochemistry-corrosion-catalysis-and-green-hydrogen/lesson-14-audio-script.txt)
